@@ -1,0 +1,10 @@
+{
+  "name": "pr-playground",
+  "version": "0.1.0",
+  "description": "Mini command-line toolbox with zero dependencies",
+  "type": "module",
+  "private": true,
+  "bin": { "mini": "bin/mini.js" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
